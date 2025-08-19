@@ -20,7 +20,7 @@ function App() {
 
   return (
     <main className="app">
-      <h1>My first react project</h1>
+      <h1>Test</h1>
       <section className="grid">
         {users.map((user) => (
           <User
